@@ -1,0 +1,275 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Voara - Community Manager et boutique Minye.">
+  <title>VOARA | Community Manager & Minye</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #faf8ff;
+      color: #29243a;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #fff;
+      padding: 18px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      box-shadow: 0 2px 12px #00000010;
+    }
+
+    .logo {
+      color: #7546a8;
+      font-size: 27px;
+      font-weight: bold;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #393044;
+      margin: 8px;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #a45bc8;
+    }
+
+    .hero {
+      padding: 85px 8%;
+      text-align: center;
+      color: white;
+      background: linear-gradient(135deg, #7046a5, #bd78c9);
+    }
+
+    .hero h1 {
+      font-size: clamp(35px, 7vw, 55px);
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      max-width: 650px;
+      margin: 0 auto 25px;
+      font-size: 18px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: white;
+      color: #7546a8;
+      padding: 13px 25px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      margin: 5px;
+    }
+
+    section {
+      padding: 65px 8%;
+    }
+
+    .section-title {
+      text-align: center;
+      color: #7546a8;
+      font-size: 30px;
+      margin-bottom: 30px;
+    }
+
+    .intro {
+      max-width: 750px;
+      text-align: center;
+      margin: auto;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 22px;
+      margin-top: 30px;
+    }
+
+    .card {
+      background: white;
+      padding: 28px;
+      border-radius: 18px;
+      box-shadow: 0 5px 22px #39234c12;
+      text-align: center;
+    }
+
+    .card h3 {
+      color: #7546a8;
+      margin-bottom: 12px;
+    }
+
+    .minye {
+      background: #f2eafa;
+    }
+
+    .contact {
+      background: #302440;
+      color: white;
+      text-align: center;
+    }
+
+    .contact .section-title {
+      color: white;
+    }
+
+    footer {
+      text-align: center;
+      padding: 22px;
+      background: #21192c;
+      color: white;
+      font-size: 14px;
+    }
+
+    @media(max-width: 600px) {
+      header {
+        justify-content: center;
+        gap: 12px;
+      }
+
+      nav {
+        text-align: center;
+      }
+
+      nav a {
+        display: inline-block;
+        margin: 6px;
+      }
+
+      section {
+        padding: 48px 6%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">VOARA.</div>
+
+    <nav>
+      <a href="#accueil">Accueil</a>
+      <a href="#apropos">À propos</a>
+      <a href="#services">Services</a>
+      <a href="#minye">Minye</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="accueil">
+    <h1>Bienvenue chez VOARA</h1>
+    <p>
+      Communication digitale, Community Management
+      et découverte de la boutique Minye.
+    </p>
+    <a href="#services" class="btn">Découvrir mes services</a>
+    <a href="#contact" class="btn">Me contacter</a>
+  </section>
+
+  <section id="apropos">
+    <h2 class="section-title">À propos de Voara</h2>
+
+    <div class="intro">
+      <p>
+        Bienvenue sur mon site professionnel.
+        Je m'intéresse à la communication digitale,
+        à la création de contenu et à la gestion
+        des réseaux sociaux.
+      </p>
+      <p>
+        Mon objectif est d'accompagner les marques
+        et les petites entreprises dans leur présence
+        et leur visibilité en ligne.
+      </p>
+    </div>
+  </section>
+
+  <section id="services">
+    <h2 class="section-title">Mes services</h2>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Community Management</h3>
+        <p>
+          Gestion et animation des pages Facebook
+          et des réseaux sociaux.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Création de contenu</h3>
+        <p>
+          Création de publications, visuels
+          et contenus pour les réseaux sociaux.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Communication digitale</h3>
+        <p>
+          Accompagnement pour améliorer
+          la présence et la visibilité en ligne.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="minye" id="minye">
+    <h2 class="section-title">MINYE Boutique</h2>
+
+    <div class="intro">
+      <h3>La mode féminine à votre portée</h3>
+      <p>
+        Minye est une boutique dédiée à la vente
+        de vêtements et accessoires pour femme.
+        Découvrez notre univers et nos articles.
+      </p>
+
+      <a href="#" class="btn">
+        Découvrir Minye
+      </a>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2 class="section-title">Contact</h2>
+
+    <p>
+      Vous avez un projet ou souhaitez collaborer ?
+    </p>
+
+    <p style="margin:20px 0;">
+      Contactez-moi pour discuter de vos besoins
+      en communication digitale.
+    </p>
+
+    <a href="mailto:VOTRE-EMAIL@example.com" class="btn">
+      Envoyer un email
+    </a>
+  </section>
+
+  <footer>
+    <p>© 2026 VOARA - Tous droits réservés.</p>
+    <p>Community Management | Boutique Minye</p>
+  </footer>
+
+</body>
+</html>
